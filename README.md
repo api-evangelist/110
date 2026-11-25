@@ -86,19 +86,19 @@ Agent skills built on the API.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [110 Domain Security](https://apis.io/security/110/110-domain-security/)
+- [1→10 Domain Security](https://apis.io/security/110/110-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [110 Plans Pricing](https://apis.io/plans/110/110-plans-pricing/)
+- [1→10 Plans Pricing](https://apis.io/plans/110/110-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [110 Rate Limits](https://apis.io/rate-limits/110/110-rate-limits/)
+- [1→10 Rate Limits](https://apis.io/rate-limits/110/110-rate-limits/)
 
 ## Where to find this API
 
@@ -114,18 +114,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 23.8** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 24.9** — emerging · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
-| Discoverability | 49.1 |
+| Discoverability | 50.0 |
 | Contract quality | 0.0 |
 | Contract governance | 18.2 |
-| Operational transparency | 13.2 |
+| Operational transparency | 14.3 |
 | Developer ergonomics | 31.0 |
-| Access clarity | 42.1 |
+| Access clarity | 46.8 |
 
-**Agent readiness 6.1** — agent-aware
+**Agent readiness 6.0** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -148,6 +148,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
 **Regulatory alignment 17.3** — Horizontal (data, software, accessibility, platform)
 
